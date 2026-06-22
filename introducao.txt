@@ -1,0 +1,2 @@
+-Introdução 
+    O versionamento de arquivos surgiu da necessidade de controlar alterações em documentos e códigos-fonte ao longo do tempo. Antes das ferramentas modernas, equipes de desenvolvimento enfrentavam dificuldades para acompanhar mudanças, corrigir erros e manter diferentes versões de um mesmo projeto. Com o avanço da tecnologia, sistemas de controle de versão foram criados para facilitar a organização, a colaboração entre desenvolvedores e a recuperação de versões anteriores quando necessário.
