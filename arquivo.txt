@@ -1,2 +1,5 @@
 -Introdução
     O versionamento de arquivos surgiu da necessidade de controlar alterações em documentos e códigos-fonte ao longo do tempo. Antes das ferramentas modernas, equipes de desenvolvimento enfrentavam dificuldades para acompanhar mudanças, corrigir erros e manter diferentes versões de um mesmo projeto. Com o avanço da tecnologia, sistemas de controle de versão foram criados para facilitar a organização, a colaboração entre desenvolvedores e a recuperação de versões anteriores quando necessário.
+
+-Desenvolvimento
+    Os sistemas de versionamento permitem registrar todas as modificações realizadas em um projeto, criando um histórico detalhado das alterações. Entre os principais benefícios estão o trabalho colaborativo, o controle de versões e a possibilidade de criar ramificações (branches) para desenvolver novas funcionalidades sem afetar o projeto principal. Atualmente, o Git é um dos sistemas de controle de versão mais utilizados no mundo, sendo amplamente adotado por empresas e desenvolvedores para gerenciar projetos de software de forma eficiente e segura.
