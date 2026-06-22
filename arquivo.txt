@@ -3,3 +3,5 @@
 
 -Desenvolvimento
     Os sistemas de versionamento permitem registrar todas as modificações realizadas em um projeto, criando um histórico detalhado das alterações. Entre os principais benefícios estão o trabalho colaborativo, o controle de versões e a possibilidade de criar ramificações (branches) para desenvolver novas funcionalidades sem afetar o projeto principal. Atualmente, o Git é um dos sistemas de controle de versão mais utilizados no mundo, sendo amplamente adotado por empresas e desenvolvedores para gerenciar projetos de software de forma eficiente e segura.
+-Conclusão
+    O versionamento tornou-se uma ferramenta essencial no desenvolvimento de software, pois permite organizar alterações, facilitar o trabalho em equipe e garantir maior segurança no gerenciamento de projetos. Ferramentas como o Git possibilitam acompanhar o histórico de mudanças, corrigir erros e manter diferentes versões de um projeto de maneira prática. Dessa forma, o controle de versão contribui significativamente para a qualidade e a produtividade no desenvolvimento de sistemas.
